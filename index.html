@@ -35,7 +35,8 @@ header .w>a{font-weight:800;font-size:20px;letter-spacing:-.02em}
 .hero{padding-block:clamp(20px,4vw,48px) 28px}
 .hero h1{font-size:clamp(46px,9vw,104px);line-height:.96}
 .hero p{font-size:clamp(18px,2.2vw,22px);line-height:1.45;max-width:34em;margin-top:20px;color:var(--soft)}
-.art{display:block;width:100%;height:clamp(230px,36vw,440px)}
+.art{display:block;width:100%;height:max(230px,35vw)}
+.roof{fill:light-dark(#141414,#f5f5f5)}
 </style>
 <header><div class="w"><a href="#top">Colin Huver</a><nav><a href="#need">Requirements</a><a href="#apply">Apply</a></nav></div></header>
 <main id="top">
@@ -45,7 +46,7 @@ header .w>a{font-weight:800;font-size:20px;letter-spacing:-.02em}
 </div></section>
 <svg class="art" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A warehouse with one dock door open">
 <path d="M0 90L1200 24V420H0Z" fill="#ededed"/>
-<path d="M0 66L1200 0V28L0 94Z" fill="#141414"/>
+<path class="roof" d="M0 66L1200 0V28L0 94Z"/>
 <path d="M0 94L1200 28V44L0 110Z" fill="#c9c9c9"/>
 <g fill="#141414"><path d="M250 170h180v210H250zM510 170h180v210H510zM770 170h180v210H770z"/></g>
 <g fill="#fff"><path d="M262 182h156v198H262zM782 182h156v198H782z"/></g>
